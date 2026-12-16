@@ -35,7 +35,7 @@ GitHub Actions 会在以下条件下执行构建：
 1. 读取上游 `PiliPlus` 最新 `main` 分支提交 SHA
 2. 与本仓库记录的 `.last_build_sha` 对比
 3. 若有更新，则拉取上游源码到 `pilipalus-source`
-4. 安装 Java 17、Flutter SDK
+4. 安装 Java 21、Flutter SDK
 5. 执行 `flutter pub get` 获取依赖
 6. 应用上游补丁脚本 `patch.ps1`
 7. 替换应用图标、启动背景和名称
